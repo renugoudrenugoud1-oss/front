@@ -1,0 +1,90 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px 20px 0 0;
+    background: #111;
+    color: #f9f9f9;
+    padding: 1rem 2rem;
+    background: #111;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fe7300;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    color: #f9f9f9;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background: #fe7300;
+    color: #111;
+}
+
+.nav icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 0.5rem;
+}
+
+.search-bar {
+    padding: 6px 10px;
+    border: radius 0;
+}
+
+.banner {
+    height: 70vh;
+    background-image: url("./Virat-Kohli-RCB.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #f9f9f9;
+}
+
+.banner-div {
+    background: rgba(red, green, blue, alpha);
+    backdrop-filter: blur(20px)
+}
+
+footer {
+    background: #111;
+    border-radius: 0px 0px 20px 20px;
+    padding: 20px 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
